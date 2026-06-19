@@ -1,4 +1,6 @@
 ⚽ FIFA 20 Player Analysis & Clustering Using Machine Learning
+
+
 📌 Project Overview
 
 This project focuses on analyzing and discovering hidden patterns in the FIFA 20 player dataset using Machine Learning and Data Science techniques. The main objective is to group football players based on their playing attributes, skills, and performance characteristics to identify similar player profiles.
@@ -6,6 +8,7 @@ This project focuses on analyzing and discovering hidden patterns in the FIFA 20
 The project includes complete data preprocessing, exploratory data analysis, feature engineering, dimensionality reduction, and unsupervised learning approaches to build meaningful player clusters.
 
 🎯 Objectives
+
 Analyze FIFA 20 player attributes and performance metrics
 Clean and preprocess real-world football data
 Handle missing values and data inconsistencies
@@ -13,6 +16,8 @@ Engineer meaningful features for clustering
 Reduce high-dimensional data using PCA
 Identify similar player groups using clustering algorithms
 Evaluate and compare different clustering techniques
+
+
 🛠️ Data Preprocessing & Feature Engineering
 
 The dataset was prepared by applying several preprocessing techniques:
@@ -42,6 +47,7 @@ Enabled 2D visualization of player groups
 The first few principal components retained the majority of the important information from the original features.
 
 🤖 Machine Learning Algorithms Used
+
 1. K-Means Clustering
 Groups players into predefined clusters
 Optimal number of clusters selected using:
@@ -68,6 +74,7 @@ Davies-Bouldin Index
 Evaluates similarity between clusters
 Calinski-Harabasz Score
 Measures cluster compactness and separation
+
 📊 Visualization
 
 Created visual insights using:
